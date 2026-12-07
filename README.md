@@ -390,6 +390,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `dataset` `function-calling` `tool-use`
 - [ToolBench Dataset](https://github.com/OpenBMB/ToolBench) — Tool-use data for API-oriented agent evaluation and training.
   `dataset` `tool-use` `api`
+- [agentest](https://github.com/srpadmanabhuni/agentest) — pytest for AI Agents: 165 tests, v3.9.0, no LLM judge required; for coverage planning, not a model benchmark.
+  `dataset` `tool-use` `safety` `open-source`
 
 ## Reports & Case Studies
 
