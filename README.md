@@ -294,6 +294,9 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
 - [Invariant](https://github.com/invariantlabs-ai/invariant) — Guardrails and tests over agent traces, tool calls, and app behavior.
   `framework` `guardrails` `agent-traces`
 
+- [ACB Order Check: same-total checkout regression](https://github.com/saka20130026-oss/agent-verification-api-quickstart/tree/main/order-check) — Compares a shopping agent’s candidate order against a trusted baseline in CI; the synthetic example catches a missing line-item option even when both totals match. The comparison uses a hosted API; use synthetic or redacted fixtures.
+  `regression` `ci` `tool-use`
+
 ## Cost, Latency, and Efficiency
 
 - [Langfuse](https://langfuse.com/docs) — Trace-level cost, latency, model usage, prompts, and eval scores.
