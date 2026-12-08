@@ -154,6 +154,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `benchmark` `browser-agent` `web-navigation`
 - [MiniWoB++](https://github.com/Farama-Foundation/miniwob-plusplus) — Small synthetic browser tasks for fast, controlled experiments.
   `benchmark` `browser-agent` `synthetic`
+- [Bench-DoReMi](https://github.com/HeartyHaven/Bench-DoReMi) — Agents repair 65 faulty image, text and tabular models in a sandbox; the same tasks are rerun with labeled examples, tools and fault disclosure withheld, which shows how much a pass rate depends on the context given (62% vs 4%). Preprint: [arXiv 2612.04093](https://arxiv.org/abs/2612.04093).
+  `benchmark` `ml-agent` `model-repair`
 
 ## Evaluation Frameworks
 
