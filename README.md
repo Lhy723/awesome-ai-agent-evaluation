@@ -246,6 +246,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `benchmark` `tool-use` `stateful`
 - [Ragas Tool Call Metrics](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/) — Tool-call and agent-goal metrics for application-level evals.
   `metrics` `tool-use` `agent-eval`
+- [agent-evals-starter](https://github.com/usmamalik345/agent-evals-starter) — Zero-dependency Python CLI that checks a tool-calling agent's chosen tool, arguments, tenant-id leaks and forbidden strings from a JSONL case file, and fails CI below a pass-rate threshold.
+  `framework` `tool-use` `open-source`
 
 ## Multi-Agent Evaluation
 
