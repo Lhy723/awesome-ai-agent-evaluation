@@ -340,6 +340,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `tool` `monitoring` `quality`
 - [TruLens](https://www.trulens.org/) — Feedback-based monitoring and evals for LLM applications.
   `platform` `monitoring` `feedback`
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) — Measures agent outputs and provides examples of routing responses for human review and retaining measurement evidence.
+  `production` `monitoring` `human-eval`
 
 ## Papers
 
