@@ -293,6 +293,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `framework` `metrics` `regression`
 - [Invariant](https://github.com/invariantlabs-ai/invariant) — Guardrails and tests over agent traces, tool calls, and app behavior.
   `framework` `guardrails` `agent-traces`
+- [Winnilab](https://github.com/ArielSmoliar/Winnilab) — Simulates stateful tool failures, verifies service-side effects, and replays cases for reproducible agent regression testing.
+  `framework` `tool-use` `robustness` `open-source`
 
 ## Cost, Latency, and Efficiency
 
