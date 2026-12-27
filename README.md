@@ -293,6 +293,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `framework` `metrics` `regression`
 - [Invariant](https://github.com/invariantlabs-ai/invariant) — Guardrails and tests over agent traces, tool calls, and app behavior.
   `framework` `guardrails` `agent-traces`
+- [AIGov partial workflow recovery](https://huggingface.co/datasets/aigovdev/aigov-partial-workflow-recovery) — Recorded synthetic episodes compare stop, retry and state-guided recovery using independently observed effects, rather than goal labels alone.
+  `dataset` `reliability` `tool-use`
 
 ## Cost, Latency, and Efficiency
 
