@@ -278,6 +278,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `tool` `red-teaming` `security`
 - [PyRIT](https://github.com/Azure/PyRIT) — Automation framework for AI red-team workflows.
   `tool` `red-teaming` `safety`
+- [Project ALICE](https://github.com/Perry2004/project-alice) — Drop an AI agent into a world you composed: runs agents inside a real Linux microVM with a declarative fake internet to evaluate autonomous behavior, alignment, and failure modes with inspectable session traces.
+  `framework` `safety` `robustness` `open-source`
 
 ## Reliability & Failure Recovery
 
