@@ -154,6 +154,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `benchmark` `browser-agent` `web-navigation`
 - [MiniWoB++](https://github.com/Farama-Foundation/miniwob-plusplus) — Small synthetic browser tasks for fast, controlled experiments.
   `benchmark` `browser-agent` `synthetic`
+- [Agent Memory Testbench](https://github.com/xmpuspus/agent-memory-testbench) – Replays 24 authored cases to check which records an agent could cite at the time of a question.
+  `benchmark` `memory` `offline`
 
 ## Evaluation Frameworks
 
