@@ -236,6 +236,8 @@ Focused on resources that make agent behavior easier to test, compare, debug, or
   `benchmark` `function-calling` `tool-use`
 - [tau2-bench / tau3-bench](https://github.com/sierra-research/tau2-bench) — Multi-turn tool-use tasks with simulated users, policies, and database-state scoring.
   `benchmark` `tool-use` `customer-service`
+- [AICC Bench](https://arxiv.org/abs/2612.30293) — Tests when a voice agent needs another search and whether the caller hears the correct answer in time.
+  `benchmark` `tool-use` `customer-service`
 - [ToolBench](https://github.com/OpenBMB/ToolBench) — Large API-oriented benchmark for tool learning and tool use.
   `benchmark` `tool-use` `api`
 - [API-Bank](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank) — API choice, API calling, and multi-step tool chaining.
